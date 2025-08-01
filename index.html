@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="text">
+            <h1 class="son">1</h1>
+        </div>
+        <div class="coin"><img class="tanga" src="pngwing.com.png" alt=""></div>
+    </div>
+</body>
+
+
+
+<script>
+
+    document.addEventListener("DOMContentLoaded", () => {
+
+        let n = 0
+
+        document.querySelector(".tanga").addEventListener("click", () => {
+            n++
+ document.querySelector(".son").innerHTML = n
+
+})
+
+})
+
+</script>
+
+</html>
